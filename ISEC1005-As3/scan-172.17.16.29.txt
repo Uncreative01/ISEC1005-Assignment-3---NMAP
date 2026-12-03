@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Wed Dec  2 15:37:58 2026 as: nmap -sT -p- -n -Pn -T4 --stats-every 30s -oN scan-172.17.16.29.txt 172.17.16.29
+Nmap scan report for 172.17.16.29
+Host is up (0.0012s latency).
+Not shown: 65532 filtered tcp ports (no-response)
+PORT      STATE SERVICE
+3306/tcp  open  mysql
+7680/tcp  open  pando-pub
+33060/tcp open  mysqlx
+
+# Nmap done at Wed Dec  2 16:12:46 2026 -- 1 IP address (1 host up) scanned in 2087.94 seconds
